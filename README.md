@@ -1,82 +1,38 @@
-# Qostanay Bilim-Innovation Lyceum Website
+# Qostanay Bilim-Innovation Lyceum (BIL)
 
-Modern, multilingual official-style website for **Қостанай «Білім-Инновация» лицей-интернаты** (Kostanay BIL for gifted boys).
+Modern dark + gold multilingual website for **Қостанай «Білім-Инновация»**.
 
-**Address:** Kobylandy batyr Ave. 31, Qostanay, Kazakhstan  
-**Phone:** +7 (7142) 55-04-11  
-**Instagram:** [@bil.qostanay](https://www.instagram.com/bil.qostanay/)  
-**Network:** [bil.edu.kz](https://bil.edu.kz/)
+**Live (after Pages enabled):** https://nurzhk.github.io/bil-qostanay/
+
+**Repo:** https://github.com/NurZHK/bil-qostanay
 
 ## Features
+- 4 languages: KK / RU / EN / TR
+- Premium fonts: Manrope + Cormorant Garamond
+- Photo gallery + hero photos
+- SVG logo
+- Interactive map (Qostanay, Kobylandy batyr 31)
+- Admission (bilemtihan.kz), teachers careers, achievements
+- Mobile responsive, dark/gold design
 
-- **4 languages:** Kazakh (KK), Russian (RU), English (EN), Turkish (TR)
-- Dark theme with gold accents
-- Responsive design (mobile-first)
-- Sections: Home, About, Programs, Achievements, Admission, Teachers/Careers, Campus Life, Contact + Map
-- Official admission flow (bilemtihan.kz)
-- Teacher application / careers info
-- Student achievements highlights
-- Interactive map (Google Maps embed + 2GIS link)
-- Smooth animations, counters, language switcher
-- Ready for **GitHub Pages**
+## Enable GitHub Pages (required once)
+1. Open https://github.com/NurZHK/bil-qostanay/settings/pages
+2. **Source** → Deploy from a branch
+3. Branch: **main** / folder: **/ (root)**
+4. Save
+5. Wait 1–2 minutes → open https://nurzhk.github.io/bil-qostanay/
 
-## Quick start
+## Complete the upload (if files missing)
+Upload from the zip:
+- `index.html` (full version)
+- `js/i18n.js` (4 languages)
+- `images/logo.svg`
+- `css/extras.css`
 
-Open `index.html` in a browser, or serve locally:
+Via GitHub web: **Add file → Upload files** → drag from zip → Commit.
 
-```bash
-# Python
-python -m http.server 8080
-
-# Node
-npx serve .
-```
-
-## Deploy to GitHub Pages
-
-1. Create a new repository (e.g. `bil-qostanay` or `qostbil`).
-2. Push this folder as the root (or put files in `/docs`).
-3. Settings → Pages → Source: Deploy from branch `main` / root (or `/docs`).
-4. Your site will be at `https://<username>.github.io/<repo>/`.
-
-```bash
-git init
-git add .
-git commit -m "Initial: Qostanay BIL website"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
-
-## Structure
-
-```
-bil-qostanay-website/
-├── index.html
-├── css/style.css
-├── js/
-│   ├── i18n.js      # Translations (KK/RU/EN/TR)
-│   └── main.js      # Interactions
-├── assets/
-├── images/
-└── README.md
-```
-
-## Customization
-
-- Edit texts in `js/i18n.js`.
-- Colors: CSS variables in `css/style.css` (`--gold`, `--bg-deep`, etc.).
-- Add real logo: replace the `.logo-icon` text with an `<img>`.
-- Update map coordinates / iframe if needed.
-- Connect real email forms or CMS later if required.
-
-## Sources & official info
-
-- Network: [bil.edu.kz](https://bil.edu.kz/)
-- Admissions platform: [bilemtihan.kz](https://bilemtihan.kz)
-- School Instagram: [bil.qostanay](https://www.instagram.com/bil.qostanay/)
-- 2GIS: [Лицей-интернат Білім-Инновация](https://2gis.kz/kostanaj/firm/70000001035018317)
-
----
-
-Built for Bil Qostanay · Dark + Gold design · Multilingual · GitHub-ready
+## Official links
+- Network: https://bil.edu.kz/
+- Instagram: https://www.instagram.com/bil.qostanay/
+- Admissions: https://bilemtihan.kz
+- Address: Kobylandy batyr Ave. 31, Qostanay · +7 (7142) 55-04-11
