@@ -15,6 +15,7 @@
   <link rel="icon" href="images/logo.svg" />
 </head>
 <body>
+  <div id="scroll-progress"></div>
   <div id="preloader"><div class="loader-ring"></div><div class="loader-text">BIL Qostanay</div></div>
 
   <header class="header" id="header">
@@ -38,6 +39,11 @@
         <a href="#contact" class="nav-link" data-i18n="nav_contact">Байланыс</a>
       </nav>
       <div class="nav-actions">
+        <div class="logo-tools">
+          <input type="file" id="logo-upload" accept="image/*" />
+          <button type="button" id="logo-upload-btn">Logo</button>
+          <button type="button" id="logo-reset">Reset</button>
+        </div>
         <div class="lang-switcher">
           <button class="lang-btn active" data-lang="kk">KK</button>
           <button class="lang-btn" data-lang="ru">RU</button>
@@ -64,10 +70,10 @@
         <a href="#history" class="btn btn-outline" data-i18n="btn_learn">Толығырақ</a>
       </div>
       <div class="hero-photo-strip">
-        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=400&q=80" alt="Campus" loading="lazy" />
-        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&q=80" alt="Students" loading="lazy" />
-        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&q=80" alt="Lab" loading="lazy" />
-        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=400&q=80" alt="Class" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500&q=80" alt="Campus" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=500&q=80" alt="Students" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=500&q=80" alt="Lab" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500&q=80" alt="Class" loading="lazy" />
       </div>
       <div class="hero-stats">
         <div class="stat"><span class="stat-num" data-count="30">0</span>+<span class="stat-label" data-i18n="stat_years">жыл</span></div>
@@ -96,20 +102,9 @@
           <p data-i18n="about_vision">Жаһандық бәсекеге қабілетті, патриоттық құндылықтары бар жас көшбасшылар.</p>
         </div>
         <div class="about-card">
-          <div class="about-icon"><svg viewBox="0 0 24 24"><path d="M4 21V5a1 1 0 011-1h6v17M14 21V9h6a1 1 0 011 1v11M8 8h.01M8 12h.01M8 16h.01M17 12h.01M17 16h.01"/></svg></div>
+          <div class="about-icon"><svg viewBox="0 0 24 24"><path d="M4 21V5a1 1 0 011-1h6v17M14 21V9h6a1 1 0 011 1v11"/></svg></div>
           <h3 data-i18n="about_history_title">Тарих</h3>
           <p data-i18n="about_history">1994 жылдан. 2016 жылы «Білім-Инновация» деп қайта аталды.</p>
-        </div>
-      </div>
-      <div class="values">
-        <h3 class="values-title" data-i18n="values_title">Құндылықтар</h3>
-        <div class="values-grid">
-          <div class="value-item"><span class="icon"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><span data-i18n="val1">Өзін-өзі жетілдіру</span></div>
-          <div class="value-item"><span class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><circle cx="16" cy="9" r="2.5"/><path d="M3 19c0-3 2.7-5.5 6-5.5s6 2.5 6 5.5"/></svg></span><span data-i18n="val2">Құрмет</span></div>
-          <div class="value-item"><span class="icon"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 007.5.5l2-2a5 5 0 00-7-7l-1.2 1.2"/><path d="M14 11a5 5 0 00-7.5-.5l-2 2a5 5 0 007 7l1.2-1.2"/></svg></span><span data-i18n="val3">Ынтымақтастық</span></div>
-          <div class="value-item"><span class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-3z"/></svg></span><span data-i18n="val4">Жауапкершілік</span></div>
-          <div class="value-item"><span class="icon"><svg viewBox="0 0 24 24"><path d="M6 5h12l3 5-9 11L3 10l3-5z"/></svg></span><span data-i18n="val5">Адалдық</span></div>
-          <div class="value-item"><span class="icon"><svg viewBox="0 0 24 24"><path d="M4 21V4M4 4c4 0 5 2 9 2s5-2 7-2v10c-2 0-3 2-7 2s-5-2-9-2"/></svg></span><span data-i18n="val6">Патриотизм</span></div>
         </div>
       </div>
     </div>
@@ -120,11 +115,9 @@
       <div class="section-header">
         <span class="section-tag" data-i18n="hist_tag">Тарих</span>
         <h2 class="section-title" data-i18n="hist_title">Лицей тарихы</h2>
-        <p class="section-desc" data-i18n="hist_desc">1994 → «Білім-Инновация» — 30+ жыл.</p>
       </div>
       <div class="timeline">
         <div class="timeline-item"><div class="timeline-year">1994</div><div class="timeline-body"><h3 data-i18n="hist_1_title">Құрылу</h3><p data-i18n="hist_1_desc">БИН 940840000380. Қазақ-түрік лицейі.</p></div></div>
-        <div class="timeline-item"><div class="timeline-year">1990s–2016</div><div class="timeline-body"><h3 data-i18n="hist_2_title">Өсу</h3><p data-i18n="hist_2_desc">STEM, ағылшын, олимпиадалар.</p></div></div>
         <div class="timeline-item"><div class="timeline-year">2016</div><div class="timeline-body"><h3 data-i18n="hist_3_title">«Білім-Инновация»</h3><p data-i18n="hist_3_desc">Қайта атау және мемлекеттік басқару.</p></div></div>
         <div class="timeline-item"><div class="timeline-year">Бүгін</div><div class="timeline-body"><h3 data-i18n="hist_4_title">Қостанай БИЛ</h3><p data-i18n="hist_4_desc">Қобыланды батыр, 31. Директор: Садырбаев Дархан Зейноллаевич.</p></div></div>
       </div>
@@ -138,10 +131,9 @@
         <h2 class="section-title" data-i18n="prog_title">Бағдарламалар</h2>
       </div>
       <div class="programs-grid">
-        <div class="program-card featured"><div class="program-badge">STEM</div><h3 data-i18n="prog_stem_title">STEM</h3><p data-i18n="prog_stem_desc">Математика, физика, химия, биология, информатика.</p><ul><li data-i18n="prog_stem_1">Ағылшын тілінде STEM</li><li data-i18n="prog_stem_2">Зертханалар</li><li data-i18n="prog_stem_3">Олимпиадалар</li></ul></div>
+        <div class="program-card featured"><div class="program-badge">STEM</div><h3 data-i18n="prog_stem_title">STEM</h3><p data-i18n="prog_stem_desc">Математика, физика, химия, биология, информатика.</p></div>
         <div class="program-card"><h3 data-i18n="prog_lang_title">4 тіл</h3><p data-i18n="prog_lang_desc">Қазақ, орыс, ағылшын, түрік.</p><div class="lang-pills"><span>KK</span><span>RU</span><span>EN</span><span>TR</span></div></div>
         <div class="program-card"><h3 data-i18n="prog_board_title">Интернат</h3><p data-i18n="prog_board_desc">Пансион және қауіпсіздік.</p></div>
-        <div class="program-card"><h3 data-i18n="prog_extra_title">Қосымша</h3><p data-i18n="prog_extra_desc">Спорт, IT, парламент.</p></div>
       </div>
     </div>
   </section>
@@ -157,6 +149,22 @@
         <div class="ach-stat"><div class="ach-num">Top-100</div><div class="ach-label" data-i18n="ach_top100">Гранттар</div></div>
         <div class="ach-stat"><div class="ach-num">100%</div><div class="ach-label" data-i18n="ach_uni">ЖОО</div></div>
       </div>
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee">
+          <span><strong>STEM</strong> · English medium</span>
+          <span><strong>4 languages</strong> · KK RU EN TR</span>
+          <span><strong>~60</strong> places · Grade 7</span>
+          <span><strong>bilemtihan.kz</strong></span>
+          <span><strong>Kobylandy 31</strong></span>
+          <span><strong>@bil.qostanay</strong></span>
+          <span><strong>STEM</strong> · English medium</span>
+          <span><strong>4 languages</strong> · KK RU EN TR</span>
+          <span><strong>~60</strong> places · Grade 7</span>
+          <span><strong>bilemtihan.kz</strong></span>
+          <span><strong>Kobylandy 31</strong></span>
+          <span><strong>@bil.qostanay</strong></span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -169,18 +177,11 @@
       </div>
       <div class="admission-steps">
         <div class="step"><div class="step-num">01</div><h3 data-i18n="adm_s1_title">Тіркелу</h3><p data-i18n="adm_s1_desc">bilemtihan.kz</p></div>
-        <div class="step"><div class="step-num">02</div><h3 data-i18n="adm_s2_title">Құжаттар</h3><p data-i18n="adm_s2_desc">Куәлік, фото, өтініш</p></div>
+        <div class="step"><div class="step-num">02</div><h3 data-i18n="adm_s2_title">Құжаттар</h3><p data-i18n="adm_s2_desc">Куәлік, фото</p></div>
         <div class="step"><div class="step-num">03</div><h3 data-i18n="adm_s3_title">Емтихан</h3><p data-i18n="adm_s3_desc">60 сұрақ · 110 мин</p></div>
         <div class="step"><div class="step-num">04</div><h3 data-i18n="adm_s4_title">Қабылдау</h3><p data-i18n="adm_s4_desc">Рейтинг</p></div>
       </div>
       <div class="admission-info"><div class="info-box">
-        <h4 data-i18n="adm_info_title">Маңызды</h4>
-        <ul>
-          <li data-i18n="adm_info_1">6 → 7 сынып</li>
-          <li data-i18n="adm_info_2">Қазақ / орыс топтары</li>
-          <li data-i18n="adm_places">~60 орын (40 / 20)</li>
-          <li data-i18n="adm_info_4">bilemtihan.kz</li>
-        </ul>
         <a href="https://bilemtihan.kz" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="adm_btn">Тіркелу</a>
       </div></div>
     </div>
@@ -193,8 +194,7 @@
         <h2 class="section-title" data-i18n="teach_title">Мұғалімдерге</h2>
       </div>
       <div class="teachers-grid">
-        <div class="teacher-card"><h3 data-i18n="teach_why_title">Неге БИЛ?</h3><ul><li data-i18n="teach_why_1">Күшті орта</li><li data-i18n="teach_why_2">Ротация</li><li data-i18n="teach_why_3">Даму</li></ul></div>
-        <div class="teacher-card highlight"><h3 data-i18n="teach_contact_title">Байланыс</h3><p data-i18n="teach_contact_desc">Әкімшілік</p><p><strong>+7 (7142) 55-04-11</strong></p><p>kostanayktl@mail.ru</p></div>
+        <div class="teacher-card highlight"><h3 data-i18n="teach_contact_title">Байланыс</h3><p><strong>+7 (7142) 55-04-11</strong></p><p>kostanayktl@mail.ru</p></div>
       </div>
     </div>
   </section>
@@ -206,10 +206,12 @@
         <h2 class="section-title">Лицей</h2>
       </div>
       <div class="gallery">
-        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80" alt="Campus" loading="lazy" /><span>Campus</span></div>
-        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80" alt="Students" loading="lazy" /><span>Students</span></div>
-        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80" alt="Lab" loading="lazy" /><span>Lab</span></div>
-        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80" alt="Class" loading="lazy" /><span>Class</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900&q=80" alt="Campus" loading="lazy" /><span>Campus</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=900&q=80" alt="Students" loading="lazy" /><span>Students</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900&q=80" alt="Lab" loading="lazy" /><span>STEM Lab</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=900&q=80" alt="Learning" loading="lazy" /><span>Learning</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=900&q=80" alt="Library" loading="lazy" /><span>Library</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900&q=80" alt="Team" loading="lazy" /><span>Community</span></div>
       </div>
     </div>
   </section>
@@ -223,11 +225,10 @@
       <div class="contact-grid">
         <div class="contact-info">
           <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.2-6-10a6 6 0 1112 0c0 4.8-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg></span><div><strong data-i18n="contact_addr_label">Мекенжай</strong><p data-i18n="contact_addr">Қобыланды батыр, 31<br>Қостанай</p></div></div>
-          <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 006 6L16.5 13l4 1.5v3a2 2 0 01-2 2A16 16 0 014.5 5a2 2 0 012-2z"/></svg></span><div><strong data-i18n="contact_phone_label">Телефон</strong><p><a href="tel:+77142550411">+7 (7142) 55-04-11</a></p><p><a href="tel:+77142550936">+7 (7142) 55-09-36</a></p></div></div>
-          <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></span><div><strong data-i18n="contact_email_label">Email</strong><p>kostanayktl@mail.ru</p><p>boss.kgu@mail.ru</p></div></div>
+          <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 006 6L16.5 13l4 1.5v3a2 2 0 01-2 2A16 16 0 014.5 5a2 2 0 012-2z"/></svg></span><div><strong data-i18n="contact_phone_label">Телефон</strong><p><a href="tel:+77142550411">+7 (7142) 55-04-11</a></p></div></div>
+          <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></span><div><strong data-i18n="contact_email_label">Email</strong><p>kostanayktl@mail.ru</p></div></div>
           <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></span><div><strong data-i18n="contact_director">Директор</strong><p>Садырбаев Дархан Зейноллаевич</p></div></div>
-          <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong data-i18n="contact_hours">Жұмыс уақыты</strong><p>Пн–Пт 09:00–13:00 · 14:00–18:00</p></div></div>
-          <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 4 5.5 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.5-4-9s1.5-6.5 4-9z"/></svg></span><div><strong data-i18n="contact_social_label">Әлеуметтік желілер</strong>
+          <div class="contact-item"><span class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 4 5.5 4 9s-1.5 6.5-4 9"/></svg></span><div><strong data-i18n="contact_social_label">Әлеуметтік желілер</strong>
             <div class="social-links">
               <a href="https://www.instagram.com/bil.qostanay/" target="_blank" rel="noopener" class="social-btn">Instagram</a>
               <a href="https://www.facebook.com/kostanaybilim" target="_blank" rel="noopener" class="social-btn">Facebook</a>
@@ -239,7 +240,6 @@
           <div class="map-container">
             <iframe title="Map" src="https://maps.google.com/maps?q=53.247974,63.681695&z=16&output=embed" width="100%" height="100%" style="border:0" allowfullscreen loading="lazy"></iframe>
           </div>
-          <div class="map-3d-note">Kobylandy batyr 31 · 2GIS / Google</div>
         </div>
       </div>
     </div>
@@ -253,21 +253,25 @@
       </div>
       <div class="footer-links">
         <h4 data-i18n="footer_links">Сілтемелер</h4>
-        <a href="#history" data-i18n="nav_history">Тарих</a>
         <a href="#admission" data-i18n="nav_admission">Қабылдау</a>
         <a href="https://bilemtihan.kz" target="_blank" rel="noopener">bilemtihan.kz</a>
       </div>
       <div class="footer-links">
         <h4 data-i18n="footer_official">Ресми</h4>
-        <a href="https://bil.edu.kz/" target="_blank" rel="noopener">МОФ Білім-Инновация</a>
+        <a href="https://bil.edu.kz/" target="_blank" rel="noopener">bil.edu.kz</a>
         <a href="https://www.instagram.com/bil.qostanay/" target="_blank" rel="noopener">@bil.qostanay</a>
       </div>
     </div>
     <div class="footer-bottom">
       <p>© 2026 КММ «Дарынды балаларға арналған БІЛІМ-ИННОВАЦИЯ лицей-интернаты»</p>
-      <p class="github-note">https://nurzhk.github.io/bil-qostanay/</p>
     </div>
   </footer>
+
+  <div class="toast" id="toast"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightbox-img" alt="" />
+  </div>
 
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
