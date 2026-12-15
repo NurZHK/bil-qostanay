@@ -3,23 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Қостанай «Білім-Инновация» лицей-интернаты — дарынды балаларға арналған үздік білім беру мекемесі. STEM, 4 тіл, олимпиадалар." />
+  <meta name="description" content="Қостанай Білім-Инновация лицей-интернаты — STEM, 4 тіл, олимпиадалар" />
   <title>Қостанай БИЛ | Bilim-Innovation Qostanay</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/extras.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
 </head>
 <body>
-  <div id="preloader">
-    <div class="loader-ring"></div>
-    <div class="loader-text">BIL Qostanay</div>
-  </div>
+  <div id="preloader"><div class="loader-ring"></div><div class="loader-text">BIL Qostanay</div></div>
+
   <header class="header" id="header">
     <div class="container nav-container">
       <a href="#home" class="logo">
-        <span class="logo-icon">BIL</span>
+        <img src="images/logo.svg" alt="BIL" class="logo-img" width="48" height="48" />
         <span class="logo-text">
           <span class="logo-main" data-i18n="logo_main">Қостанай БИЛ</span>
           <span class="logo-sub" data-i18n="logo_sub">Bilim-Innovation</span>
@@ -28,11 +27,12 @@
       <nav class="nav" id="nav">
         <a href="#home" class="nav-link active" data-i18n="nav_home">Басты бет</a>
         <a href="#about" class="nav-link" data-i18n="nav_about">Біз туралы</a>
+        <a href="#history" class="nav-link" data-i18n="nav_history">Тарих</a>
         <a href="#programs" class="nav-link" data-i18n="nav_programs">Бағдарламалар</a>
         <a href="#achievements" class="nav-link" data-i18n="nav_achievements">Жетістіктер</a>
         <a href="#admission" class="nav-link" data-i18n="nav_admission">Қабылдау</a>
         <a href="#teachers" class="nav-link" data-i18n="nav_teachers">Мұғалімдер</a>
-        <a href="#life" class="nav-link" data-i18n="nav_life">Лицей өмірі</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
         <a href="#contact" class="nav-link" data-i18n="nav_contact">Байланыс</a>
       </nav>
       <div class="nav-actions">
@@ -42,17 +42,13 @@
           <button class="lang-btn" data-lang="en">EN</button>
           <button class="lang-btn" data-lang="tr">TR</button>
         </div>
-        <button class="burger" id="burger" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
     </div>
   </header>
+
   <section class="hero" id="home">
-    <div class="hero-bg">
-      <div class="hero-overlay"></div>
-      <div class="hero-particles" id="particles"></div>
-    </div>
+    <div class="hero-bg"><div class="hero-overlay"></div><div class="hero-particles" id="particles"></div></div>
     <div class="container hero-content">
       <div class="hero-badge" data-i18n="hero_badge">Дарынды ұлдарға арналған лицей-интернат</div>
       <h1 class="hero-title">
@@ -63,7 +59,13 @@
       <p class="hero-desc" data-i18n="hero_desc">Жаратылыстану-математикалық бағыттағы терең білім, 4 тіл, олимпиадалық дайындық және күшті құндылықтар жүйесі.</p>
       <div class="hero-cta">
         <a href="#admission" class="btn btn-primary" data-i18n="btn_apply">Қабылдауға өтініш</a>
-        <a href="#about" class="btn btn-outline" data-i18n="btn_learn">Толығырақ</a>
+        <a href="#history" class="btn btn-outline" data-i18n="btn_learn">Толығырақ</a>
+      </div>
+      <div class="hero-photo-strip">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=400&q=80" alt="Campus" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&q=80" alt="Students" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&q=80" alt="Lab" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=400&q=80" alt="Class" loading="lazy" />
       </div>
       <div class="hero-stats">
         <div class="stat"><span class="stat-num" data-count="30">0</span>+<span class="stat-label" data-i18n="stat_years">жыл тәжірибе</span></div>
@@ -73,6 +75,7 @@
     </div>
     <div class="scroll-hint"><span></span></div>
   </section>
+
   <section class="section about" id="about">
     <div class="container">
       <div class="section-header">
@@ -98,7 +101,160 @@
       </div>
     </div>
   </section>
-  <p style="text-align:center;padding:2rem;color:#a0a0a8">Full site files: open local zip or upload remaining sections from bil-qostanay-website.zip if this page is incomplete.</p>
+
+  <section class="section history" id="history">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="hist_tag">Тарих</span>
+        <h2 class="section-title" data-i18n="hist_title">Лицей тарихы</h2>
+        <p class="section-desc" data-i18n="hist_desc">Қазақ-түрік лицейлерінен «Білім-Инновация» желісіне дейін — 30+ жыл үздік білім.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><div class="timeline-year">1992–1994</div><div class="timeline-body"><h3 data-i18n="hist_1_title">Құрылу</h3><p data-i18n="hist_1_desc">Қазақстан мен Түркия ынтымақтастығы аясында қазақ-түрік лицейлері ашылды. Қостанайда дарынды ұлдарға арналған лицей-интернат жұмысын бастады.</p></div></div>
+        <div class="timeline-item"><div class="timeline-year">1990s–2016</div><div class="timeline-body"><h3 data-i18n="hist_2_title">Өсу және сапа</h3><p data-i18n="hist_2_desc">STEM пәндері, ағылшын тілінде оқыту, олимпиадалық мектеп мәдениеті қалыптасты. Түлектер үздік университеттерге түсе бастады.</p></div></div>
+        <div class="timeline-item"><div class="timeline-year">2016</div><div class="timeline-body"><h3 data-i18n="hist_3_title">«Білім-Инновация»</h3><p data-i18n="hist_3_desc">Лицейлер «Білім-Инновация» болып қайта аталды және мемлекеттік басқаруға өтті. МОФ «Білім-Инновация» желіні үйлестіреді.</p></div></div>
+        <div class="timeline-item"><div class="timeline-year">Бүгін</div><div class="timeline-body"><h3 data-i18n="hist_4_title">Қостанай БИЛ</h3><p data-i18n="hist_4_desc">Қобыланды батыр, 31. 4 тіл, STEM, интернат, олимпиадалар және 100% ЖОО-ға түсу — дарынды ұлдардың үйі.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section programs" id="programs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="prog_tag">Білім беру</span>
+        <h2 class="section-title" data-i18n="prog_title">Бағдарламалар мен ерекшеліктер</h2>
+      </div>
+      <div class="programs-grid">
+        <div class="program-card featured"><div class="program-badge">STEM</div><h3 data-i18n="prog_stem_title">Жаратылыстану-математика</h3><p data-i18n="prog_stem_desc">Математика, физика, химия, биология және информатика ағылшын тілінде. Олимпиадалық дайындық — басты басымдық.</p><ul><li data-i18n="prog_stem_1">Ағылшын тілінде STEM</li><li data-i18n="prog_stem_2">Зертханалар мен робототехника</li><li data-i18n="prog_stem_3">Халықаралық олимпиадалар</li></ul></div>
+        <div class="program-card"><h3 data-i18n="prog_lang_title">4 тілдік орта</h3><p data-i18n="prog_lang_desc">Қазақ, орыс, ағылшын және түрік тілдері.</p><div class="lang-pills"><span>Қазақша</span><span>Русский</span><span>English</span><span>Türkçe</span></div></div>
+        <div class="program-card"><h3 data-i18n="prog_board_title">Интернат</h3><p data-i18n="prog_board_desc">Толық пансион: тұру, тамақтану, тәрбие және 24/7 қауіпсіздік.</p></div>
+        <div class="program-card"><h3 data-i18n="prog_extra_title">Қосымша білім</h3><p data-i18n="prog_extra_desc">Спорт, өнер, дебат, IT-клубтар, лицей парламенті.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section achievements" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="ach_tag">Нәтижелер</span>
+        <h2 class="section-title" data-i18n="ach_title">Оқушылар жетістіктері</h2>
+      </div>
+      <div class="ach-stats">
+        <div class="ach-stat"><div class="ach-num gold">38+</div><div class="ach-label" data-i18n="ach_regional">Облыстық олимпиада жүлделері</div></div>
+        <div class="ach-stat"><div class="ach-num">Top-100</div><div class="ach-label" data-i18n="ach_top100">Әлемдік университеттерге гранттар</div></div>
+        <div class="ach-stat"><div class="ach-num">100%</div><div class="ach-label" data-i18n="ach_uni">ЖОО-ға түсу</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section admission" id="admission">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="adm_tag">Қабылдау</span>
+        <h2 class="section-title" data-i18n="adm_title">Қалай түсуге болады?</h2>
+        <p class="section-desc" data-i18n="adm_desc">7-сыныпқа қабылдау конкурстық. Тіркелу — online на bilemtihan.kz</p>
+      </div>
+      <div class="admission-steps">
+        <div class="step"><div class="step-num">01</div><h3 data-i18n="adm_s1_title">Тіркелу</h3><p data-i18n="adm_s1_desc">bilemtihan.kz сайтында онлайн тіркеліңіз.</p></div>
+        <div class="step"><div class="step-num">02</div><h3 data-i18n="adm_s2_title">Құжаттар</h3><p data-i18n="adm_s2_desc">Туу туралы куәлік, фото, өтініш.</p></div>
+        <div class="step"><div class="step-num">03</div><h3 data-i18n="adm_s3_title">Емтихан</h3><p data-i18n="adm_s3_desc">60 сұрақ: математика/логика + оқу сауаттылығы.</p></div>
+        <div class="step"><div class="step-num">04</div><h3 data-i18n="adm_s4_title">Қабылдау</h3><p data-i18n="adm_s4_desc">Рейтинг бойынша ең жоғары балл.</p></div>
+      </div>
+      <div class="admission-info"><div class="info-box">
+        <h4 data-i18n="adm_info_title">Маңызды</h4>
+        <ul>
+          <li data-i18n="adm_info_1">6-сынып → 7-сынып</li>
+          <li data-i18n="adm_info_2">Қазақ / орыс топтары</li>
+          <li data-i18n="adm_info_4">bilemtihan.kz</li>
+        </ul>
+        <a href="https://bilemtihan.kz" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="adm_btn">Тіркелуге өту</a>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="section teachers" id="teachers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="teach_tag">Кадрлар</span>
+        <h2 class="section-title" data-i18n="teach_title">Мұғалімдерге</h2>
+      </div>
+      <div class="teachers-grid">
+        <div class="teacher-card"><h3 data-i18n="teach_why_title">Неге БИЛ?</h3><ul><li data-i18n="teach_why_1">Күшті академиялық орта</li><li data-i18n="teach_why_2">Ротация және тәжірибе</li><li data-i18n="teach_why_3">Кәсіби даму</li></ul></div>
+        <div class="teacher-card highlight"><h3 data-i18n="teach_contact_title">Байланыс</h3><p data-i18n="teach_contact_desc">Әкімшілік:</p><p><strong>+7 (7142) 55-04-11</strong></p><p>kostanaybil@mail.kz</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery</span>
+        <h2 class="section-title">Лицей в фото</h2>
+      </div>
+      <div class="gallery">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80" alt="Campus" loading="lazy" /><span>Campus</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80" alt="Students" loading="lazy" /><span>Students</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80" alt="Lab" loading="lazy" /><span>STEM Lab</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80" alt="Class" loading="lazy" /><span>Classroom</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80" alt="Library" loading="lazy" /><span>Library</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80" alt="Future" loading="lazy" /><span>Future</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="contact_tag">Байланыс</span>
+        <h2 class="section-title" data-i18n="contact_title">Бізбен байланысыңыз</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item"><span class="ci-icon">📍</span><div><strong data-i18n="contact_addr_label">Мекенжай</strong><p data-i18n="contact_addr">Қобыланды батыр даңғылы, 31<br>Қостанай, Қазақстан</p></div></div>
+          <div class="contact-item"><span class="ci-icon">📞</span><div><strong data-i18n="contact_phone_label">Телефон</strong><p><a href="tel:+77142550411">+7 (7142) 55-04-11</a></p></div></div>
+          <div class="contact-item"><span class="ci-icon">✉️</span><div><strong>Email</strong><p>kostanaybil@mail.kz</p></div></div>
+          <div class="contact-item"><span class="ci-icon">🌐</span><div><strong data-i18n="contact_social_label">Әлеуметтік желілер</strong>
+            <div class="social-links">
+              <a href="https://www.instagram.com/bil.qostanay/" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+              <a href="https://www.facebook.com/kostanaybilim" target="_blank" rel="noopener" class="social-btn">Facebook</a>
+              <a href="https://bil.edu.kz/" target="_blank" rel="noopener" class="social-btn">bil.edu.kz</a>
+            </div>
+          </div></div>
+        </div>
+        <div class="map-wrapper">
+          <div class="map-container">
+            <iframe title="Map" src="https://maps.google.com/maps?q=53.247974,63.681695&z=16&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="map-3d-note">📍 Қобыланды батыр, 31 · 2GIS / Google Maps</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><img src="images/logo.svg" alt="BIL" class="logo-img" width="40" height="40" /><span class="logo-text"><span class="logo-main">Қостанай БИЛ</span><span class="logo-sub">Bilim-Innovation</span></span></div>
+        <p data-i18n="footer_desc">Дарынды ұлдарға арналған лицей-интернат. Сапалы білім — жарқын болашақ.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer_links">Сілтемелер</h4>
+        <a href="#history" data-i18n="nav_history">Тарих</a>
+        <a href="#admission" data-i18n="nav_admission">Қабылдау</a>
+        <a href="https://bilemtihan.kz" target="_blank" rel="noopener">bilemtihan.kz</a>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer_official">Ресми</h4>
+        <a href="https://bil.edu.kz/" target="_blank" rel="noopener">МОФ Білім-Инновация</a>
+        <a href="https://www.instagram.com/bil.qostanay/" target="_blank" rel="noopener">@bil.qostanay</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Қостанай «Білім-Инновация» лицей-интернаты</p>
+      <p class="github-note">https://nurzhk.github.io/bil-qostanay/</p>
+    </div>
+  </footer>
+
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
