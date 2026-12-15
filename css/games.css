@@ -1,0 +1,25 @@
+.games-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.game-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem}
+.game-card h3{font-size:1.05rem;margin-bottom:.75rem;color:var(--gold-light)}
+.game-meta{font-size:.8rem;color:var(--text-muted);margin-bottom:1rem}
+.memory-board{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
+.mem-card{aspect-ratio:1;border:1px solid var(--border);border-radius:8px;background:var(--bg-elevated);position:relative;cursor:pointer}
+.mem-card .mem-back,.mem-card .mem-front{position:absolute;inset:0;display:grid;place-items:center;backface-visibility:hidden;border-radius:8px;transition:transform .35s}
+.mem-card .mem-back{background:linear-gradient(135deg,rgba(201,162,39,.15),var(--bg-elevated))}
+.mem-card .mem-front{font-size:1.35rem;font-weight:600;color:var(--gold);transform:rotateY(180deg);background:var(--bg-card)}
+.mem-card.flipped .mem-back,.mem-card.matched .mem-back{transform:rotateY(180deg)}
+.mem-card.flipped .mem-front,.mem-card.matched .mem-front{transform:rotateY(0)}
+.mem-card.matched{border-color:var(--gold);opacity:.85}
+.quiz-opt{display:block;width:100%;text-align:left;padding:.65rem .9rem;margin-bottom:.4rem;border:1px solid var(--border);border-radius:8px;background:var(--bg-elevated);color:var(--text);font-size:.9rem;cursor:pointer}
+.quiz-opt:hover{border-color:var(--gold);color:var(--gold)}
+#math-q{font-family:var(--font-display);font-size:1.6rem;margin:1rem 0;color:var(--gold-light)}
+#math-input{width:100%;padding:.7rem 1rem;border:1px solid var(--border);border-radius:8px;background:var(--bg-elevated);color:var(--text);font-size:1.1rem}
+#math-input.wrong{border-color:#c44}
+.math-row{display:flex;gap:.75rem;align-items:center;margin-top:.75rem;flex-wrap:wrap}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.ig-card{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--bg-card);transition:.25s;text-decoration:none;color:inherit;display:block}
+.ig-card:hover{border-color:rgba(201,162,39,.4);transform:translateY(-3px)}
+.ig-card .ig-thumb{aspect-ratio:1;background:var(--bg-elevated) center/cover no-repeat;display:grid;place-items:center;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted)}
+.ig-card .ig-body{padding:.85rem 1rem;font-size:.85rem;color:var(--text-muted);line-height:1.45}
+.ig-card .ig-body strong{display:block;color:var(--text);margin-bottom:.25rem;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase}
+.ig-link-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem;justify-content:center}
