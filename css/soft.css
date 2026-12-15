@@ -1,0 +1,35 @@
+/* Soft layer: calmer palette, rounder shapes, gentle motion */
+:root{--bg:#131722;--bg-soft:#171c29;--card:#1c2231;--text:#eceef3;--muted:#a3a9b8;--gold:#dcc57e;--gold-dim:#b5a068;--gold-soft:rgba(220,197,126,.11);--border:rgba(220,197,126,.12);--radius:22px;--radius-sm:14px;--ease:cubic-bezier(.22,1,.36,1)}
+body{background:radial-gradient(1200px 600px at 80% -10%,rgba(220,197,126,.06),transparent 60%),var(--bg);background-attachment:fixed}
+.site-header{margin:.7rem auto 0;width:min(100% - 1.5rem,1080px);top:.6rem;border-radius:999px;border:1px solid rgba(255,255,255,.07);background:rgba(26,32,46,.6);padding:0 .6rem}
+.site-header.scrolled{background:rgba(26,32,46,.82)}
+.header-inner{width:100%;padding:0 .5rem}
+.site-nav a{position:relative;padding:.3rem 0}
+.site-nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1.5px;background:var(--gold);border-radius:2px;transform:scaleX(0);transition:transform .4s var(--ease)}
+.site-nav a.active{color:var(--gold)}.site-nav a.active::after,.site-nav a:hover::after{transform:scaleX(1)}
+.lang{transition:background .3s var(--ease),color .3s}
+.hero-text>*{animation:rise .9s var(--ease) both}
+.hero-text>:nth-child(2){animation-delay:.08s}.hero-text>:nth-child(3){animation-delay:.16s}.hero-text>:nth-child(4){animation-delay:.24s}.hero-text>:nth-child(5){animation-delay:.32s}
+.hero-visual{animation:rise 1.1s .2s var(--ease) both;transition:transform .8s var(--ease)}
+.hero-visual:hover{transform:translateY(-4px)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.btn{transition:background .35s var(--ease),border-color .35s,color .35s,transform .35s var(--ease),box-shadow .35s}
+.btn.primary{box-shadow:0 8px 24px rgba(220,197,126,.16)}.btn.primary:hover{box-shadow:0 12px 30px rgba(220,197,126,.24)}
+.btn:active{transform:scale(.97)}
+.toc,.contact-card,.hero-facts div,.info-table,.map-card,.embed-3d,.hero-visual{border-color:rgba(255,255,255,.07)}
+.contact-card{position:relative;transition:border-color .4s,background .4s}.contact-card:hover{border-color:var(--border);background:var(--gold-soft)}
+.copy-btn{position:absolute;top:.7rem;right:.7rem;border:0;background:transparent;color:var(--muted);font:inherit;font-size:.72rem;padding:.2rem .55rem;border-radius:999px;cursor:pointer;opacity:0;transition:opacity .3s,background .3s,color .3s}
+.contact-card:hover .copy-btn,.copy-btn:focus-visible{opacity:1}.copy-btn:hover{background:var(--gold-soft);color:var(--gold)}
+@media(hover:none){.copy-btn{opacity:.8}}
+.steps li,.timeline-list li{transition:padding-left .4s var(--ease)}.steps li:hover{padding-left:2.9rem}
+.embed-3d{position:relative}
+.embed-cover{position:absolute;inset:0 0 2.4rem 0;display:grid;place-items:center;border:0;width:100%;cursor:pointer;color:var(--text);font:inherit;font-weight:560;background:rgba(19,23,34,.45);backdrop-filter:blur(3px);transition:opacity .5s var(--ease)}
+.embed-cover span{padding:.7rem 1.3rem;border-radius:999px;background:rgba(26,32,46,.85);border:1px solid var(--border)}
+.embed-cover.gone{opacity:0;pointer-events:none}
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.1);background:rgba(26,32,46,.8);backdrop-filter:blur(12px);color:var(--gold);font-size:1.1rem;cursor:pointer;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .4s var(--ease),transform .4s var(--ease);z-index:60}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);background:rgba(26,32,46,.95);border:1px solid var(--border);color:var(--text);padding:.6rem 1.1rem;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;transition:all .4s var(--ease);z-index:70}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+@media(max-width:860px){.site-header{border-radius:26px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.soft-fade{opacity:1;transform:none}}

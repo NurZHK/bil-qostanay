@@ -16,7 +16,9 @@ Repo: https://github.com/NurZHK/bil-qostanay
 | Map | Google Maps — Kobylandy batyr 31, Qostanay |
 | History | Timeline 1992 → today |
 | Languages | KK / RU / EN / TR |
-| Design | Dark + gold, responsive, smooth animations |
+| Design | Soft dark + warm gold, glass header, gentle motion, responsive |
+| 3D | `3d.html` interactive campus model (soft-styled), embedded on the home page |
+| Extras | Working KK/RU/EN/TR switch, scroll-spy nav, count-up facts, copy-contact buttons, back-to-top |
 
 ## Enable GitHub Pages (once)
 1. Open https://github.com/NurZHK/bil-qostanay/settings/pages  
