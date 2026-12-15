@@ -1,0 +1,141 @@
+/* Minimal redesign */
+:root {
+  --font: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-display: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+  --bg-deep: #0b0b0d;
+  --bg-dark: #121214;
+  --bg-card: #161618;
+  --bg-elevated: #1c1c1f;
+  --gold: #c9a227;
+  --gold-light: #e0c056;
+  --gold-dark: #9a7b1a;
+  --text: #f2f2f0;
+  --text-muted: #8a8a8e;
+  --border: rgba(201, 162, 39, 0.12);
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+body {
+  font-family: var(--font);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  font-size: clamp(2.6rem, 6.5vw, 4.2rem);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.section-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: 0.9;
+}
+
+.about-card, .program-card, .teacher-card, .life-card, .ach-stat, .step, .ach-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: none;
+}
+
+.about-card:hover, .program-card:hover, .life-card:hover {
+  border-color: rgba(201, 162, 39, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: #0b0b0d;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: 8px;
+  box-shadow: none;
+}
+.btn-primary:hover {
+  background: var(--gold-light);
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.btn-outline:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: transparent;
+}
+
+.logo-img {
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
+
+.nav-link {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.lang-btn {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.hero-badge {
+  border-radius: 4px;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.timeline::before {
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  width: 1px;
+}
+.timeline-item::before {
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--bg-deep);
+  box-shadow: 0 0 0 1px var(--gold);
+}
+
+.gallery-item {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+.gallery-item span {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.stat-num, .ach-num {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+}
+
+.particle { opacity: 0.15; }
